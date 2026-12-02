@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "measured_at": "00:06 CET",
+ "measured_at": "12:03 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -106,7 +106,7 @@
   "1423451": {
    "chrastany": {
     "state": "in_stock",
-    "units": 18,
+    "units": 17,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -130,14 +130,14 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    },
    "brno": {
@@ -169,7 +169,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 17,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -181,11 +181,11 @@
    "praha_liboc": {
     "state": "out_of_stock",
     "units": 0,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
-    "restock": "Očekáváme dnes (2. 12. 2026)",
-    "restock_date": "2026-12-02",
+    "restock": null,
+    "restock_date": null,
     "zero_since": "2026-12-02",
     "low": false,
     "promos": [],
@@ -194,7 +194,7 @@
    "horni_pocernice": {
     "state": "in_stock",
     "units": 5,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -232,7 +232,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 4,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -244,7 +244,7 @@
    "praha_liboc": {
     "state": "in_stock",
     "units": 5,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -256,7 +256,7 @@
    "horni_pocernice": {
     "state": "in_stock",
     "units": 6,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -294,7 +294,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 6,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -306,7 +306,7 @@
    "praha_liboc": {
     "state": "in_stock",
     "units": 3,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -317,8 +317,8 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 2,
-    "price": 1299.9,
+    "units": 1,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -453,7 +453,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 7,
+    "units": 6,
     "price": 749.9,
     "sale_price": null,
     "sale_id": null,
@@ -543,7 +543,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 5,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -555,7 +555,7 @@
    "praha_liboc": {
     "state": "in_stock",
     "units": 5,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -567,7 +567,7 @@
    "horni_pocernice": {
     "state": "in_stock",
     "units": 5,
-    "price": 1299.9,
+    "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -608,8 +608,8 @@
     "price": 57.9,
     "sale_price": null,
     "sale_id": null,
-    "restock": "Očekáváme dnes (2. 12. 2026)",
-    "restock_date": "2026-12-02",
+    "restock": null,
+    "restock_date": null,
     "zero_since": "2026-11-29",
     "low": false,
     "promos": [],
@@ -642,7 +642,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 9,
+    "units": 50,
     "price": 57.9,
     "sale_price": null,
     "sale_id": null,
@@ -806,7 +806,7 @@
   "1474799": {
    "chrastany": {
     "state": "in_stock",
-    "units": 9,
+    "units": 8,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -854,7 +854,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 14,
+    "units": 11,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
