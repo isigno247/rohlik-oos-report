@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "measured_at": "05:11 CET",
+ "measured_at": "16:12 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -106,7 +106,7 @@
   "1423451": {
    "chrastany": {
     "state": "in_stock",
-    "units": 16,
+    "units": 15,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -168,7 +168,7 @@
   "1423452": {
    "chrastany": {
     "state": "in_stock",
-    "units": 16,
+    "units": 15,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -193,7 +193,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 5,
+    "units": 3,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -505,7 +505,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 16,
+    "units": 15,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -891,7 +891,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 8,
+    "units": 13,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -965,7 +965,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 21,
+    "units": 19,
     "price": 154.9,
     "sale_price": null,
     "sale_id": null,
