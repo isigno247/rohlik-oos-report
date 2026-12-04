@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "measured_at": "06:29 CET",
+ "measured_at": "22:04 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -106,7 +106,7 @@
   "1423451": {
    "chrastany": {
     "state": "in_stock",
-    "units": 14,
+    "units": 13,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -130,7 +130,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 5,
+    "units": 3,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -154,14 +154,14 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    }
   },
@@ -255,14 +255,14 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    },
    "brno": {
@@ -305,7 +305,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 3,
+    "units": 2,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -418,7 +418,7 @@
   "1423458": {
    "chrastany": {
     "state": "in_stock",
-    "units": 11,
+    "units": 10,
     "price": 709.9,
     "sale_price": null,
     "sale_id": null,
@@ -430,7 +430,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 11,
+    "units": 10,
     "price": 709.9,
     "sale_price": null,
     "sale_id": null,
@@ -829,7 +829,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 17,
+    "units": 16,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -853,7 +853,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 11,
+    "units": 10,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -891,7 +891,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 13,
+    "units": 12,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -965,7 +965,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 19,
+    "units": 18,
     "price": 154.9,
     "sale_price": null,
     "sale_id": null,
