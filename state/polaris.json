@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "measured_at": "21:46 CET",
+ "date": "2026-12-06",
+ "measured_at": "14:51 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -130,7 +130,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 3,
+    "units": 2,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -154,7 +154,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 5,
+    "units": 4,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -168,7 +168,7 @@
   "1423452": {
    "chrastany": {
     "state": "in_stock",
-    "units": 15,
+    "units": 14,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -189,7 +189,7 @@
     "zero_since": "2026-12-02",
     "low": false,
     "promos": [],
-    "days_at_zero": 4
+    "days_at_zero": 5
    },
    "horni_pocernice": {
     "state": "in_stock",
@@ -255,7 +255,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 5,
+    "units": 4,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -293,14 +293,14 @@
   "1423456": {
    "chrastany": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    },
    "praha_liboc": {
@@ -326,7 +326,7 @@
     "zero_since": "2026-12-03",
     "low": false,
     "promos": [],
-    "days_at_zero": 3
+    "days_at_zero": 4
    },
    "brno": {
     "state": "not_listed",
@@ -492,7 +492,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 8,
+    "units": 7,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -528,7 +528,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 9,
+    "units": 8,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -566,7 +566,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 5,
+    "units": 4,
     "price": 1099.0,
     "sale_price": null,
     "sale_id": null,
@@ -743,7 +743,7 @@
     "zero_since": "2026-11-21",
     "low": false,
     "promos": [],
-    "days_at_zero": 15
+    "days_at_zero": 16
    },
    "praha_liboc": {
     "state": "not_listed",
@@ -770,7 +770,7 @@
     "zero_since": "2026-11-19",
     "low": false,
     "promos": [],
-    "days_at_zero": 17
+    "days_at_zero": 18
    },
    "brno": {
     "state": "not_listed",
