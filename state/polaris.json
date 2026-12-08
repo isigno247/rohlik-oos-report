@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "measured_at": "17:01 CET",
+ "date": "2026-12-08",
+ "measured_at": "03:26 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -106,7 +106,7 @@
   "1423451": {
    "chrastany": {
     "state": "in_stock",
-    "units": 13,
+    "units": 12,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -169,7 +169,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 13,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -181,7 +181,7 @@
    "praha_liboc": {
     "state": "out_of_stock",
     "units": 0,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": "Očekáváme ve st.",
@@ -189,12 +189,12 @@
     "zero_since": "2026-12-02",
     "low": false,
     "promos": [],
-    "days_at_zero": 6
+    "days_at_zero": 7
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 1,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -232,7 +232,7 @@
    "chrastany": {
     "state": "out_of_stock",
     "units": 0,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": "Očekáváme ve st.",
@@ -240,12 +240,12 @@
     "zero_since": "2026-12-07",
     "low": false,
     "promos": [],
-    "days_at_zero": 1
+    "days_at_zero": 2
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 3,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -257,7 +257,7 @@
    "horni_pocernice": {
     "state": "in_stock",
     "units": 4,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -294,8 +294,8 @@
   "1423456": {
    "chrastany": {
     "state": "in_stock",
-    "units": 5,
-    "price": 1099.0,
+    "units": 4,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -307,7 +307,7 @@
    "praha_liboc": {
     "state": "in_stock",
     "units": 1,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -319,7 +319,7 @@
    "horni_pocernice": {
     "state": "out_of_stock",
     "units": 0,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": "Očekáváme ve st.",
@@ -327,7 +327,7 @@
     "zero_since": "2026-12-03",
     "low": false,
     "promos": [],
-    "days_at_zero": 5
+    "days_at_zero": 6
    },
    "brno": {
     "state": "not_listed",
@@ -544,7 +544,7 @@
    "chrastany": {
     "state": "in_stock",
     "units": 4,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -556,7 +556,7 @@
    "praha_liboc": {
     "state": "in_stock",
     "units": 2,
-    "price": 1099.0,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -567,8 +567,8 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 4,
-    "price": 1099.0,
+    "units": 3,
+    "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
@@ -744,7 +744,7 @@
     "zero_since": "2026-11-21",
     "low": false,
     "promos": [],
-    "days_at_zero": 17
+    "days_at_zero": 18
    },
    "praha_liboc": {
     "state": "not_listed",
@@ -771,7 +771,7 @@
     "zero_since": "2026-11-19",
     "low": false,
     "promos": [],
-    "days_at_zero": 19
+    "days_at_zero": 20
    },
    "brno": {
     "state": "not_listed",
@@ -805,7 +805,7 @@
   "1474799": {
    "chrastany": {
     "state": "in_stock",
-    "units": 11,
+    "units": 10,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -879,14 +879,14 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    },
    "horni_pocernice": {
