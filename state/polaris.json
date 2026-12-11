@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "measured_at": "21:03 CET",
+ "date": "2026-12-11",
+ "measured_at": "07:01 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -201,7 +201,7 @@
     "zero_since": "2026-12-10",
     "low": false,
     "promos": [],
-    "days_at_zero": 1
+    "days_at_zero": 2
    },
    "brno": {
     "state": "not_listed",
@@ -231,14 +231,14 @@
   "1423454": {
    "chrastany": {
     "state": "in_stock",
-    "units": 6,
+    "units": 5,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
-    "low": false,
+    "low": true,
     "promos": []
    },
    "praha_liboc": {
@@ -859,7 +859,7 @@
   "1474800": {
    "chrastany": {
     "state": "in_stock",
-    "units": 11,
+    "units": 21,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
