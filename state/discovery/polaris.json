@@ -1,9 +1,19 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "status": "ok",
- "source": "Rohlik sitemap, 20140 product URLs",
+ "source": "Rohlik sitemap, 19951 product URLs",
  "note": "",
- "candidates": [],
+ "candidates": [
+  {
+   "id": 1454632,
+   "url": "https://www.rohlik.cz/1454632-polaris-single-protein-pate-konzerva-pro-psy-hovezi",
+   "brand": "Polaris",
+   "name": "Polaris Single Protein Paté konzerva pro psy hovězí",
+   "confirmed": true
+  }
+ ],
  "other_brand": [],
- "alerted": []
+ "alerted": [
+  1454632
+ ]
 }
