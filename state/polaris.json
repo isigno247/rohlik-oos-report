@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "measured_at": "22:27 CET",
+ "date": "2026-12-15",
+ "measured_at": "11:13 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -106,63 +106,108 @@
   "1423451": {
    "chrastany": {
     "state": "in_stock",
-    "units": 50,
+    "units": 48,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581382,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 18,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581461,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 14,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581583,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "in_stock",
     "units": 17,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581501,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "in_stock",
     "units": 26,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581421,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1423452": {
@@ -189,7 +234,7 @@
     "zero_since": "2026-12-14",
     "low": false,
     "promos": [],
-    "days_at_zero": 1
+    "days_at_zero": 2
    },
    "horni_pocernice": {
     "state": "out_of_stock",
@@ -202,7 +247,7 @@
     "zero_since": "2026-12-10",
     "low": false,
     "promos": [],
-    "days_at_zero": 5
+    "days_at_zero": 6
    },
    "brno": {
     "state": "not_listed",
@@ -358,37 +403,64 @@
     "state": "in_stock",
     "units": 8,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875021,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 5,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875031,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": true,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 10,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875046,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "not_listed",
@@ -420,61 +492,106 @@
     "state": "in_stock",
     "units": 10,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875022,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 9,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875032,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 50,
     "price": 709.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875047,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 709.9,
+      "pct": 11,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "in_stock",
     "units": 11,
     "price": 749.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875037,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 749.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "in_stock",
     "units": 22,
     "price": 749.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 629.9,
+    "sale_id": 15875027,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 629.9,
+      "orig": 749.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1423448": {
@@ -482,61 +599,106 @@
     "state": "in_stock",
     "units": 11,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581383,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 10,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581462,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 19,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581584,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "in_stock",
     "units": 16,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581502,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "in_stock",
     "units": 11,
     "price": 429.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 359.9,
+    "sale_id": 15581422,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 359.9,
+      "orig": 429.9,
+      "pct": 16,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1467999": {
@@ -566,7 +728,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 5,
+    "units": 4,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -606,61 +768,106 @@
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581376,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581455,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581577,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581495,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581414,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1454634": {
@@ -736,61 +943,106 @@
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581373,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581452,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581574,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581493,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "in_stock",
     "units": 50,
     "price": 57.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 49.9,
+    "sale_id": 15581412,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 49.9,
+      "orig": 57.9,
+      "pct": 14,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1474799": {
@@ -798,37 +1050,64 @@
     "state": "in_stock",
     "units": 29,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581363,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 17,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581442,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 26,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581564,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "not_listed",
@@ -844,15 +1123,24 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 20,
+    "units": 19,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581402,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    }
   },
   "1474800": {
@@ -860,37 +1148,64 @@
     "state": "in_stock",
     "units": 21,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581362,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "praha_liboc": {
     "state": "in_stock",
     "units": 18,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581441,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "horni_pocernice": {
     "state": "in_stock",
     "units": 24,
     "price": 164.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581563,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 164.9,
+      "pct": 27,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "brno": {
     "state": "not_listed",
@@ -956,15 +1271,24 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 32,
+    "units": 30,
     "price": 154.9,
-    "sale_price": null,
-    "sale_id": null,
+    "sale_price": 119.9,
+    "sale_id": 15581481,
     "restock": null,
     "restock_date": null,
     "zero_since": null,
     "low": false,
-    "promos": []
+    "promos": [
+     {
+      "type": "sale",
+      "price": 119.9,
+      "orig": 154.9,
+      "pct": 23,
+      "trigger": 1,
+      "till": "2026-12-21"
+     }
+    ]
    },
    "ostrava": {
     "state": "not_listed",
