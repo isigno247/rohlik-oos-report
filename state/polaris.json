@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "measured_at": "18:26 CET",
+ "date": "2026-12-21",
+ "measured_at": "13:13 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -127,7 +127,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 47,
+    "units": 43,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581461,
@@ -148,7 +148,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 35,
+    "units": 31,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581583,
@@ -169,7 +169,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 41,
+    "units": 40,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581501,
@@ -213,7 +213,7 @@
   "1423452": {
    "chrastany": {
     "state": "in_stock",
-    "units": 33,
+    "units": 32,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -237,7 +237,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 17,
+    "units": 16,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -275,7 +275,7 @@
   "1423454": {
    "chrastany": {
     "state": "in_stock",
-    "units": 14,
+    "units": 13,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -299,7 +299,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 8,
+    "units": 7,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -399,7 +399,7 @@
   "1423457": {
    "chrastany": {
     "state": "in_stock",
-    "units": 26,
+    "units": 24,
     "price": 709.9,
     "sale_price": 629.9,
     "sale_id": 15875021,
@@ -420,7 +420,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 16,
+    "units": 15,
     "price": 709.9,
     "sale_price": 629.9,
     "sale_id": 15875031,
@@ -488,7 +488,7 @@
   "1423458": {
    "chrastany": {
     "state": "in_stock",
-    "units": 9,
+    "units": 22,
     "price": 709.9,
     "sale_price": 629.9,
     "sale_id": 15875022,
@@ -551,7 +551,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 4,
+    "units": 3,
     "price": 749.9,
     "sale_price": 629.9,
     "sale_id": 15875037,
@@ -572,7 +572,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 29,
+    "units": 28,
     "price": 749.9,
     "sale_price": 629.9,
     "sale_id": 15875027,
@@ -595,7 +595,7 @@
   "1423448": {
    "chrastany": {
     "state": "in_stock",
-    "units": 7,
+    "units": 6,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581383,
@@ -658,7 +658,7 @@
    },
    "brno": {
     "state": "in_stock",
-    "units": 32,
+    "units": 30,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581502,
@@ -679,7 +679,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 20,
+    "units": 36,
     "price": 429.9,
     "sale_price": 359.9,
     "sale_id": 15581422,
@@ -1067,7 +1067,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 23,
+    "units": 22,
     "price": 164.9,
     "sale_price": 119.9,
     "sale_id": 15581442,
@@ -1121,7 +1121,7 @@
    },
    "ostrava": {
     "state": "in_stock",
-    "units": 47,
+    "units": 46,
     "price": 164.9,
     "sale_price": 119.9,
     "sale_id": 15581402,
@@ -1144,7 +1144,7 @@
   "1474800": {
    "chrastany": {
     "state": "in_stock",
-    "units": 29,
+    "units": 34,
     "price": 164.9,
     "sale_price": 119.9,
     "sale_id": 15581362,
@@ -1186,7 +1186,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 18,
+    "units": 17,
     "price": 164.9,
     "sale_price": 119.9,
     "sale_id": 15581563,
