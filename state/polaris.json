@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "measured_at": "12:59 CET",
+ "measured_at": "20:32 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -130,7 +130,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 30,
+    "units": 29,
     "price": 429.9,
     "sale_price": null,
     "sale_id": null,
@@ -168,7 +168,7 @@
   "1423452": {
    "chrastany": {
     "state": "in_stock",
-    "units": 31,
+    "units": 30,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -230,7 +230,7 @@
   "1423454": {
    "chrastany": {
     "state": "in_stock",
-    "units": 13,
+    "units": 12,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -292,7 +292,7 @@
   "1423456": {
    "chrastany": {
     "state": "in_stock",
-    "units": 15,
+    "units": 14,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
@@ -451,16 +451,17 @@
     "promos": []
    },
    "brno": {
-    "state": "in_stock",
-    "units": 1,
+    "state": "out_of_stock",
+    "units": 0,
     "price": 749.9,
     "sale_price": null,
     "sale_id": null,
     "restock": null,
     "restock_date": null,
-    "zero_since": null,
-    "low": true,
-    "promos": []
+    "zero_since": "2026-12-22",
+    "low": false,
+    "promos": [],
+    "days_at_zero": 1
    },
    "ostrava": {
     "state": "in_stock",
@@ -818,7 +819,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 49,
+    "units": 48,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -868,7 +869,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 12,
+    "units": 11,
     "price": 164.9,
     "sale_price": null,
     "sale_id": null,
@@ -982,7 +983,7 @@
   "chrastany": 12,
   "praha_liboc": 12,
   "horni_pocernice": 12,
-  "brno": 6,
+  "brno": 5,
   "ostrava": 6
  },
  "verification": {
