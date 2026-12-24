@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "measured_at": "12:51 CET",
+ "measured_at": "20:03 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -553,7 +553,7 @@
    },
    "praha_liboc": {
     "state": "in_stock",
-    "units": 10,
+    "units": 9,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
