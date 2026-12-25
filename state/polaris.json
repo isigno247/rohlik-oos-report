@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "measured_at": "20:03 CET",
+ "date": "2026-12-25",
+ "measured_at": "12:44 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -378,7 +378,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 21,
+    "units": 20,
     "price": 709.9,
     "sale_price": null,
     "sale_id": null,
@@ -461,7 +461,7 @@
     "zero_since": "2026-12-22",
     "low": false,
     "promos": [],
-    "days_at_zero": 3
+    "days_at_zero": 4
    },
    "ostrava": {
     "state": "in_stock",
