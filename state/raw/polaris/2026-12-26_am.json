@@ -20,21 +20,31 @@
   }
  },
  "horni_pocernice": {
-  "1423452": {
+  "1454634": {
+   "stock": null,
+   "product": null
+  },
+  "1474802": {
+   "stock": null,
+   "product": null
+  }
+ },
+ "brno": {
+  "1423458": {
    "stock": {
-    "productId": 1423452,
-    "warehouseId": 8799,
+    "productId": 1423458,
+    "warehouseId": 8793,
     "packageInfo": {
-     "amount": 12.0,
+     "amount": 5.0,
      "unit": "kg"
     },
     "preorderEnabled": false,
     "maxBasketAmount": 0,
     "maxBasketAmountReason": "AVAILABLE",
-    "unavailabilityReason": "Vyprodáno. Očekáváme ve st.",
+    "unavailabilityReason": null,
     "deliveryRestriction": null,
     "expectedReplenishment": null,
-    "availabilityDimension": 5,
+    "availabilityDimension": -1,
     "shelfLife": null,
     "billablePackaging": null,
     "tooltips": [],
@@ -44,12 +54,12 @@
     "inStock": false
    },
    "product": {
-    "id": 1423452,
-    "name": "Polaris Adult All Breed bezobilné granule s čerstvým masem s hovězím a krůtím pro psy",
-    "slug": "polaris-adult-all-breed-bezobilne-granule-s-cerstvym-masem-s-hovezim-a-krutim-pro-psy",
-    "mainCategoryId": 300112879,
+    "id": 1423458,
+    "name": "Polaris Adult Small Breed bezobilné granule s čerstvým masem s lososem a krůtím pro psy",
+    "slug": "polaris-adult-small-breed-bezobilne-granule-s-cerstvym-masem-s-lososem-a-krutim-pro-psy",
+    "mainCategoryId": 300112877,
     "unit": "kg",
-    "textualAmount": "12 kg",
+    "textualAmount": "5 kg",
     "badges": [],
     "archived": false,
     "premiumOnly": false,
@@ -57,7 +67,7 @@
     "brandPageLink": null,
     "brandPageDeeplink": null,
     "images": [
-     "https://cdn.rohlik.cz/images/grocery/products/1423452/1423452-1657552907554.jpg"
+     "https://cdn.rohlik.cz/images/grocery/products/1423458/1423458-1657554487345.jpg"
     ],
     "countries": [
      {
@@ -92,16 +102,6 @@
     "attachments": []
    }
   },
-  "1454634": {
-   "stock": null,
-   "product": null
-  },
-  "1474802": {
-   "stock": null,
-   "product": null
-  }
- },
- "brno": {
   "1423452": {
    "stock": null,
    "product": null
@@ -136,10 +136,6 @@
   }
  },
  "ostrava": {
-  "1454635": {
-   "stock": null,
-   "product": null
-  },
   "1423452": {
    "stock": null,
    "product": null
