@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "measured_at": "12:23 CET",
+ "measured_at": "19:11 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -316,7 +316,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 13,
+    "units": 14,
     "price": 1085.5,
     "sale_price": null,
     "sale_id": null,
