@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "measured_at": "12:42 CET",
+ "measured_at": "19:38 CET",
  "footprint": {
   "1423451": {
    "chrastany": true,
@@ -168,7 +168,7 @@
   "1423452": {
    "chrastany": {
     "state": "in_stock",
-    "units": 28,
+    "units": 27,
     "price": 1111.9,
     "sale_price": null,
     "sale_id": null,
@@ -503,7 +503,7 @@
    },
    "horni_pocernice": {
     "state": "in_stock",
-    "units": 17,
+    "units": 16,
     "price": 528.9,
     "sale_price": null,
     "sale_id": null,
